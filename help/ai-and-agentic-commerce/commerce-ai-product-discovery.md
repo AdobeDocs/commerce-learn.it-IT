@@ -59,5 +59,5 @@ Poiché gli acquirenti si rivolgono sempre più a superfici di intelligenza arti
 * Arricchimento del catalogo che genera nomi e descrizioni di prodotti ottimizzati con IA
 * Convalida dei miglioramenti tramite AI Content Visibility Checker
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492329?captions=ita)
 
