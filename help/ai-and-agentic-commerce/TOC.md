@@ -2,9 +2,9 @@
 user-guide-title: Video e tutorial su AI e Commerce agenti
 user-guide-description: Scopri le funzionalità di intelligenza artificiale e e di e-commerce attivo in Adobe Commerce tramite video e tutorial.
 breadcrumb-title: IA e Agentic Commerce
-source-git-commit: 1e3b88ec32913a3f7c47490b0140d86eb3be4f18
+source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
 workflow-type: tm+mt
-source-wordcount: '73'
+source-wordcount: '81'
 ht-degree: 2%
 ---
 
@@ -15,6 +15,7 @@ ht-degree: 2%
 + [Ricerca semantica](./semantic-search.md)
 + Agentic Commerce {#agentic-commerce}
   + [Individuazione prodotto](./commerce-ai-product-discovery.md)
+  + [Rilevamento di prodotti AI per piattaforme commerce di terze parti](./commerce-ai-product-discovery-third-party-platforms.md)
   + [Authoring agente](./agentic-authoring.md)
   + [Sviluppo agente](./agentic-development.md)
 
