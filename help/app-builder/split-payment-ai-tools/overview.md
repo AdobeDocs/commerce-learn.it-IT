@@ -12,9 +12,7 @@ source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '572'
 ht-degree: 0%
-
 ---
-
 # Creazione di un POC di pagamento frazionato: strumenti App Builder e AI
 
 Questa è la prima di una serie di tutorial che ti introducono all’utilizzo dello sviluppo assistito da intelligenza artificiale per aiutarti a creare una proof of concept di pagamento frazionato. Lavori con Adobe App Builder e Adobe Commerce nel cloud (PaaS) o on-premise, passando da una panoramica in questa sessione ai tutorial pratici che seguono. Aspettatevi obiettivi, architettura di alto livello e una roadmap per ciò che il resto della serie copre.

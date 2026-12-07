@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 480
 jira: KT-20902
-last-substantial-update: 2026-04-30T00:00:00Z
+last-substantial-update: 2026-04-30
 source-git-commit: 27811c05f066c95a60ac309472d6488295fb2c96
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 0%
-
 ---
-
 # Guida all’implementazione passo per passo del POC di pagamento frazionato
 
 Questa pagina è la tua lista di controllo per l’implementazione. Si presuppone che tu abbia già guardato la [panoramica](./overview.md) e la [demo completa](./full-demo.md) e che il tuo sito Commerce e il progetto App Builder siano entrambi pronti. Le singole pagine dei tutorial contengono informazioni dettagliate su ogni argomento di seguito. Utilizzare questa pagina per sapere cosa fare e in quale ordine.
@@ -172,8 +170,8 @@ Crea un carrello inferiore a $100, inserisci una suddivisione del credito in con
 
 * Lo stato dell&#39;ordine è `pending_payment`
 * Nell’ordine sono visibili due commenti di App Builder:
-   1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."`
-   2. `"Split payment orchestration completed. Order awaiting cash confirmation."`
+  1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."`
+  2. `"Split payment orchestration completed. Order awaiting cash confirmation."`
 
 Se non viene visualizzato alcun commento di App Builder, controlla i registri con `aio app logs` prima di continuare.
 
@@ -241,7 +239,7 @@ aio app deploy
 | I campi di pagamento frazionato non vengono visualizzati al momento del pagamento | Errori RequireJS nella console del browser; eseguire anche `bin/magento cache:flush` |
 | `"Payment could not be processed"` al momento dell&#39;ordine | `PlaceOrderPlugin` o `BalanceManagementInterface` — aggiungere la registrazione di debug temporanea in `PlaceOrderPlugin` |
 | Nessun commento di App Builder sull’ordine | Esegui `aio app logs` per verificare se l&#39;evento è stato generato e che cosa ha restituito l&#39;azione |
-| `403` da Commerce REST in App Builder | Fastly IP inserita nell&#39;elenco Consentiti — verifica prima con lo script di simulazione; se funziona, il problema è il blocco dell’IP in uscita |
+| `403` da Commerce REST in App Builder | Fastly IP: verifica prima con lo script di simulazione; se funziona, il problema è il blocco dell’IP in uscita |
 | `"The signature is invalid"` da Commerce | Conferma che `COMMERCE_BASE_URL` non ha una barra finale; conferma che l&#39;integrazione sia attivata |
 | Gli ordini non vengono visualizzati nel dashboard demo | Verifica che `extension_attributes.split_cash_status` sia presente in una risposta diretta di `GET /rest/V1/orders` |
 

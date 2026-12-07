@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 359
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
-source-wordcount: '907'
+source-wordcount: '909'
 ht-degree: 0%
-
 ---
-
 # Dividi pagamento POC: guida al test e alla verifica
 
 Questa guida illustra come verificare che ogni componente funzioni correttamente, nell’ordine in cui deve essere testato. Inizia dal basso (modulo Commerce) e continua (App Builder).
@@ -93,7 +91,7 @@ curl -X POST https://your-store.example.com/rest/V1/split-payment/set \
 ## Passaggio 6 — Inserimento di un ordine di pagamento frazionato di test
 
 1. Crea un carrello inferiore a $100 (hai effettuato l’accesso al cliente con il credito del negozio)
-2. Seleziona contanti al pagamento
+2. Select Cash al pagamento
 3. Inserire un importo in contanti inferiore al totale dell&#39;ordine (ad esempio, $ 10 di un ordine di $ 45)
 4. Conferma la visualizzazione del messaggio di credito del negozio
 5. Fai clic su **Inserisci ordine**
@@ -101,8 +99,8 @@ curl -X POST https://your-store.example.com/rest/V1/split-payment/set \
 Dopo il posizionamento dell’ordine, verifica in Commerce Admin:
 * L&#39;ordine è nello stato `pending_payment`
 * L’ordine ha due commenti sulla cronologia:
-   1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."` (da App Builder `payment-orchestrator`)
-   2. `"Split payment orchestration completed. Order awaiting cash confirmation."` (da App Builder)
+  1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."` (da App Builder `payment-orchestrator`)
+  2. `"Split payment orchestration completed. Order awaiting cash confirmation."` (da App Builder)
 * Gli importi del pagamento frazionato sono visibili nel blocco di pagamento dell’ordine
 
 > **Se non vengono visualizzati commenti di App Builder:** controllare i registri delle azioni di App Builder con `aio app logs`. L’evento non può essere stato attivato o l’azione può presentare un errore.

@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Technical Video
 duration: 861
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '1029'
 ht-degree: 0%
-
 ---
-
 # Creazione di una demo completa per il pagamento frazionato POC: App Builder
 
 Questa è la procedura dettagliata end-to-end del concetto proof of (Verifica del pagamento frazionato) basato su Adobe Commerce e Adobe App Builder. La demo presuppone che tu abbia già utilizzato strumenti di intelligenza artificiale e un prompt per produrre l’estensione in-process Commerce e l’app App Builder; questo video mostra cosa accade dopo che il codice viene unito, distribuito a un sito web Adobe Commerce Cloud utilizzando il tema Luma nativo e il progetto App Builder è live.

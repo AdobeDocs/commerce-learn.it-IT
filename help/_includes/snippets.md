@@ -3,11 +3,9 @@ title: Banner edizione
 description: Riutilizzo di elementi visivi per notare una caratteristica o pagine relative a una specifica edizione
 source-git-commit: 180bfd303df77d95c88fa518253ddff6a67c76d4
 workflow-type: tm+mt
-source-wordcount: '182'
+source-wordcount: '199'
 ht-degree: 0%
-
 ---
-
 # Banner edizione
 
 ## Funzionalità solo EE {#ee-feature}
