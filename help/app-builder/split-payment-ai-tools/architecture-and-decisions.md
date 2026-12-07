@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 293
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '863'
 ht-degree: 1%
-
 ---
-
 # Dividi pagamento POC: decisioni su architettura e progettazione
 
 In questa pagina vengono illustrate le scelte architettoniche alla base del concetto di split payment proof of concept. Leggilo prima di utilizzare i prompt di build in questa serie, in modo da comprendere come è strutturato ogni componente e come adattare i modelli nel tuo progetto.

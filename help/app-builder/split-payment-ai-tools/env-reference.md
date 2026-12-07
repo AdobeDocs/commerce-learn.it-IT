@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 115
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '243'
 ht-degree: 0%
-
 ---
-
 # Dividi pagamento POC: riferimento variabili ambiente
 
 Le stesse quattro credenziali OAuth di Commerce vengono utilizzate in ogni componente. In **[!UICONTROL Commerce Admin]**, creare un **[!UICONTROL Integration]**, quindi riutilizzare i quattro valori in ogni file `.env` seguente. (Vedi [Dividi POC pagamento: prerequisiti e configurazione dell&#39;ambiente](./prerequisites-and-setup.md) per i passaggi di attivazione.)
