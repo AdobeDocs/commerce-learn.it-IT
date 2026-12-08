@@ -1,6 +1,6 @@
 ---
-title: Panoramica di Commerce MCP
-description: Scopri come Commerce MCP e Adobe Commerce trasformano lo shopping in una conversazione, dall’individuazione dei prodotti al pagamento, utilizzando l’intelligenza artificiale con accesso completo al catalogo e al carrello.
+title: Panoramica del server MCP dell’acquirente
+description: Scopri come Shopper MCP Server e Adobe Commerce trasformano lo shopping in una conversazione, dall’individuazione dei prodotti al pagamento, utilizzando l’intelligenza artificiale con accesso completo al catalogo e al carrello.
 role: User
 level: Beginner
 doc-type: Value Video
@@ -16,16 +16,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: b6410d3ce45ad1c0bdb92c8b1272a281029b97fb
 workflow-type: tm+mt
-source-wordcount: '155'
+source-wordcount: '173'
 ht-degree: 0%
 ---
-# Panoramica di Commerce MCP
+# Panoramica del server MCP dell’acquirente
 
-[!BADGE Disponibile a breve]{type=Informative tooltip="Questa funzione sarà presto disponibile ed è soggetta a modifiche."}
-
-Commerce MCP per Adobe Commerce consente agli sviluppatori di creare esperienze agentiche personalizzate, dall’individuazione al pagamento, utilizzando dati e strumenti di e-commerce in tempo reale. In questo video, un assistente AI personalizzato utilizza Commerce MCP per trasformare le conversazioni in conversioni comprendendo le intenzioni degli acquirenti e fornendo consigli di prodotto pertinenti.
+Shopper MCP Server per Adobe Commerce consente agli sviluppatori di creare esperienze agentiche personalizzate, dall’individuazione al pagamento, utilizzando dati e strumenti di e-commerce in tempo reale. In questo video, un assistente AI personalizzato utilizza il server MCP Shopper per trasformare le conversazioni in conversioni comprendendo le intenzioni dell’acquirente e fornendo consigli di prodotto pertinenti.
 
 ## A chi serve questo video?
 
@@ -42,3 +40,7 @@ Commerce MCP per Adobe Commerce consente agli sviluppatori di creare esperienze 
 * Indicazioni contestuali post-acquisto specifiche per il prodotto acquistato
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492320?captions=ita)
+
+## Risorse aggiuntive
+
+Per ulteriori informazioni su Shopper MCP Server, consulta la [Guida di Shopper MCP Server](https://experienceleague.adobe.com/it/docs/commerce/shopper-mcp/overview).
