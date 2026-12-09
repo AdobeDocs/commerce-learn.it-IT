@@ -31,9 +31,9 @@ topic_v2:
 subfeature_v2:
   - id: 3c398179-d35a-51ba-b317-6c5b95feef5e
     internal-label: Logs
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '274'
 ht-degree: 0%
 ---
 # Rilevamento di prodotti Commerce AI
@@ -61,3 +61,6 @@ Poiché gli acquirenti si rivolgono sempre più a superfici di intelligenza arti
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492329?captions=ita)
 
+## Risorse aggiuntive
+
+Per ulteriori informazioni su come migliorare l&#39;accesso, la comprensione e la corrispondenza dei prodotti agli agenti di intelligenza artificiale in base alle finalità dell&#39;acquirente, consulta la [Guida all&#39;individuazione dei prodotti di intelligenza artificiale](https://experienceleague.adobe.com/it/docs/commerce-admin/ai-product-discovery/guide-overview).

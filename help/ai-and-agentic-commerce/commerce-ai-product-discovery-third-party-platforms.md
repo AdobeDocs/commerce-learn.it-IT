@@ -16,9 +16,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: bd84d6fbf7f409e9e02b6e3a343d9fd7d7b7d101
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '419'
 ht-degree: 0%
 ---
 
@@ -56,4 +56,8 @@ Questo video illustra l’integrazione tra Adobe Brand Visibility e Adobe Commer
 * Generazione di nomi e descrizioni di prodotti incentrati sull&#39;acquirente tramite l&#39;arricchimento dei cataloghi
 * Sincronizzazione dei contenuti di prodotti arricchiti con Salesforce Commerce Cloud e visualizzazione dell’esperienza di vetrina aggiornata
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509189?captions=ita)
+
+## Risorse aggiuntive
+
+Per ulteriori informazioni su come collegare il catalogo di e-commerce a Adobe Brand Visibility, consulta la [Guida all&#39;integrazione dei cataloghi di e-commerce con Adobe Brand Visibility](https://experienceleague.adobe.com/it/docs/commerce/abv-integration/overview).
