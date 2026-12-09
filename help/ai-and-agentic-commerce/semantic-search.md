@@ -16,7 +16,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
 source-wordcount: '212'
 ht-degree: 0%
@@ -40,9 +40,9 @@ La ricerca tradizionale delle parole chiave corrisponde alle parole esatte, ma g
 * Esempi reali di intento dell’acquirente e maggiore rilevanza delle ricerche
 * Vantaggi principali: maggiore rilevanza, meno ricerche senza risultati e migliori esperienze di acquisto
 
->[!VIDEO](https://video.tv.adobe.com/v/3492311?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/3492286)
 
 ## Risorse aggiuntive
 
-- Per le distribuzioni in Adobe Commerce su Cloud, on-premise e Adobe Commerce as a Cloud Service, consulta [[!DNL Live Search] ricerca semantica](https://experienceleague.adobe.com/it/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"} nella _Guida a Live Search_.
-- Per le distribuzioni tramite Adobe Commerce Optimizer, vedere [Ricerca semantica](https://experienceleague.adobe.com/it/docs/commerce/optimizer/setup/semantic-search){target="_blank"} nella _Guida di Commerce Optimizer_.
+* Per le distribuzioni in Adobe Commerce su Cloud, on-premise e Adobe Commerce as a Cloud Service, consulta [[!DNL Live Search] ricerca semantica](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"} nella _Guida a Live Search_.
+* Per le distribuzioni tramite Adobe Commerce Optimizer, vedere [Ricerca semantica](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/semantic-search){target="_blank"} nella _Guida di Commerce Optimizer_.
