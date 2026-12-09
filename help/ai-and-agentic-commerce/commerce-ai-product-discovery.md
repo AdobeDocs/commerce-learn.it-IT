@@ -63,4 +63,4 @@ Poiché gli acquirenti si rivolgono sempre più a superfici di intelligenza arti
 
 ## Risorse aggiuntive
 
-Per ulteriori informazioni su come migliorare l&#39;accesso, la comprensione e la corrispondenza dei prodotti agli agenti di intelligenza artificiale in base alle finalità dell&#39;acquirente, consulta la [Guida all&#39;individuazione dei prodotti di intelligenza artificiale](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview).
+Per ulteriori informazioni su come migliorare l&#39;accesso, la comprensione e la corrispondenza dei prodotti agli agenti di intelligenza artificiale in base alle finalità dell&#39;acquirente, consulta la [Guida all&#39;individuazione dei prodotti di intelligenza artificiale](https://experienceleague.adobe.com/it/docs/commerce-admin/ai-product-discovery/guide-overview).
