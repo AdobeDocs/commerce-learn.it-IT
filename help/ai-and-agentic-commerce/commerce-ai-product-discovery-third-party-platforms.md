@@ -56,7 +56,7 @@ Questo video illustra l’integrazione tra Adobe Brand Visibility e Adobe Commer
 * Generazione di nomi e descrizioni di prodotti incentrati sull&#39;acquirente tramite l&#39;arricchimento dei cataloghi
 * Sincronizzazione dei contenuti di prodotti arricchiti con Salesforce Commerce Cloud e visualizzazione dell’esperienza di vetrina aggiornata
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509189?captions=ita)
 
 ## Risorse aggiuntive
 
