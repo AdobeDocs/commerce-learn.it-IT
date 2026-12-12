@@ -36,7 +36,7 @@ Scopri quali prerequisiti controllare prima di utilizzare Adobe CX Enterprise Co
 
 Questa sessione controlla solo i prerequisiti. Nella sessione successiva verranno raccolti i dettagli della connessione.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509223)
+>[!VIDEO](https://video.tv.adobe.com/v/3509229?captions=ita)
 
 ## Video correlati
 
