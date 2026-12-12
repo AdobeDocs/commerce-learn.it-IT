@@ -50,7 +50,7 @@ Scopri come rilevare gli indirizzi IP per diversi ambienti in un progetto Adobe 
 
 * Scopri come individuare l’indirizzo IP per qualsiasi ambiente in Adobe Commerce Cloud.
 
->[!VIDEO](https://video.tv.adobe.com/v/3457493?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510222?captions=ita&learn=on)
 
 ## Comando per ottenere l’indirizzo IP
 
