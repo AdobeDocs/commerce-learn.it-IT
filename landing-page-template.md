@@ -5,11 +5,9 @@ description: descrizione guida
 seo-description: seo-description
 source-git-commit: 505de9cb6be2624984b0d6adf3ec28960d07978c
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '128'
 ht-degree: 0%
-
 ---
-
 
 # Panoramica {#overview}
 
@@ -19,15 +17,15 @@ Panoramica di 1-2 frasi del prodotto su cui si basa questa guida utente. La pres
 
 * **[Un nuovo video sulle funzioni (video)](README.md)**
   <br>
-  *Scopri questa nuova fantastica funzionalità.*
+  *Scopri questa nuova funzionalità eccezionale.*
 
 * **[Un nuovo video sulle funzioni (video)](README.md)**
   <br>
-  *Scopri questa nuova fantastica funzionalità.*
+  *Scopri questa nuova funzionalità eccezionale.*
 
 * **[Un nuovo articolo (articolo)](README.md)**
   <br>
-  *Fai clic qui per ulteriori informazioni sulla funzione xyz.*
+  *Fai clic qui per ulteriori informazioni sulla funzione xyz!*
 
 ## Prelievi personale
 
