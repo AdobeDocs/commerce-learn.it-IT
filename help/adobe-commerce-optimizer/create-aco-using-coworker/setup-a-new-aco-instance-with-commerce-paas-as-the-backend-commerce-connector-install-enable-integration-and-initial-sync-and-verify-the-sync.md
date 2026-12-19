@@ -65,4 +65,4 @@ Mantieni private le credenziali API, in particolare il segreto client. Questa pr
 
 Con il connettore installato e la sincronizzazione del catalogo verificata, torna a Collaboratore per il passaggio successivo nell’implementazione.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510539?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510545?captions=ita&learn=on)
