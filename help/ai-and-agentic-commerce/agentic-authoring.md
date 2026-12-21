@@ -16,14 +16,12 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: a72c02bee5e94e7357800fe42cd86f5166a12e9b
 workflow-type: tm+mt
-source-wordcount: '171'
+source-wordcount: '159'
 ht-degree: 0%
 ---
 # Authoring agente
-
-[!BADGE Disponibile a breve]{type=Informative tooltip="Questa funzione sarà presto disponibile ed è soggetta a modifiche."}
 
 Experience Workspace è l’ambiente di authoring agenziale che offre agli addetti al marketing e agli sviluppatori una superficie unificata, ovvero struttura di file, contenuto di pagina, metadati e anteprima live, il tutto in un’unica posizione. Il suo assistente per l’authoring di IA è in esecuzione su MCP. Si collega direttamente al catalogo dei prodotti e al contenuto del brand, per descrivere cosa si desidera creare e guardarlo mentre viene visualizzato, senza cambiare scheda, copiare-incollare o archiviare i ticket.
 
