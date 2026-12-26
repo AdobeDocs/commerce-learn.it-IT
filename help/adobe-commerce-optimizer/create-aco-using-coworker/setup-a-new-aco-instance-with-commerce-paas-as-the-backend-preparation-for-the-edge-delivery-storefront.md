@@ -47,4 +47,4 @@ Nell&#39;esempio viene utilizzato `default` come lingua di origine. È possibile
 
 Mantieni disponibili l’ID istanza, l’endpoint GraphQL, l’ID della vista catalogo e le impostazioni locali dell’origine. La sessione successiva utilizza Adobe Site Creator per creare la vetrina Edge Delivery Services.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510586?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510592?captions=ita&learn=on)
